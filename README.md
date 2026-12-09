@@ -93,7 +93,8 @@ A high-level view of business performance, including total net sales,
 total orders, average order value, estimated profit, sales trends, order
 status distribution, category sales, and top products.
 
-![Executive Overview](images/01-executive-overview.png)
+![Executive Overview]<img width="1373" height="778" alt="Screenshot 2026-12-09 123512" src="https://github.com/user-attachments/assets/2f7b6c85-ff49-4808-8300-16592020bbc2" />
+
 
 ### Page 2 -- Product Performance
 
@@ -101,7 +102,8 @@ Compares estimated profit across product categories and highlights
 products generating the highest net sales. Category, date, and product
 slicers support further exploration.
 
-![Product Performance](images/02-product-performance.png)
+![Product Performance]<img width="1371" height="768" alt="Screenshot 2026-12-09 123530" src="https://github.com/user-attachments/assets/a9ee0610-c1b5-497e-928b-893d4f38ae0e" />
+
 
 ### Page 3 -- Customer Insights
 
@@ -109,14 +111,16 @@ Explores customer contribution to sales, customer distribution by city,
 and repeat-customer information. Customer-level visuals help identify
 valuable customer groups.
 
-![Customer Insights](images/03-customer-insights.png)
+![Customer Insights]<img width="1373" height="767" alt="Screenshot 2026-12-09 123552" src="https://github.com/user-attachments/assets/dbd2d6e4-658b-448b-a867-bd26da34d46c" />
+
 
 ### Page 4 -- Regional Sales Performance
 
 Compares sales across states and cities, displays geographic sales
 distribution on a map, and shows regional sales trends over time.
 
-![Regional Sales Performance](images/04-regional-performance.png)
+![Regional Sales Performance]<img width="1371" height="772" alt="Screenshot 2026-12-09 123612" src="https://github.com/user-attachments/assets/6dd83c33-19b0-4e54-ace5-3bcec3751ac7" />
+
 
 ## Key Metrics
 
